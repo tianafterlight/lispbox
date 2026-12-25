@@ -391,3 +391,7 @@ Desktop 29.7.2, image `debian:trixie`.
 | [examples/demo.py](examples/demo.py) | The scripted demo. |
 | [examples/data/sales.csv](examples/data/sales.csv) | A small sample file for the agent command. |
 | [tests/](tests/) | The tests and the break-it check. |
+
+## License
+
+MIT. See [LICENSE](LICENSE).
